@@ -1,0 +1,137 @@
+/* VARIABLES */
+
+:root {
+    --dark: #333;
+    --light: #ededed;
+}
+
+/* RESET */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* BODY */
+
+body {
+    min-height: 100vh;
+    /* background-color: var(--light); */
+    color: var(--dark);
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-image: 
+        repeating-linear-gradient(0deg, transparent, transparent 19px, rgba(75, 85, 99, 0.08) 19px, rgba(75, 85, 99, 0.08) 20px, transparent 20px, transparent 39px, rgba(75, 85, 99, 0.08) 39px, rgba(75, 85, 99, 0.08) 40px),
+        repeating-linear-gradient(90deg, transparent, transparent 19px, rgba(75, 85, 99, 0.08) 19px, rgba(75, 85, 99, 0.08) 20px, transparent 20px, transparent 39px, rgba(75, 85, 99, 0.08) 39px, rgba(75, 85, 99, 0.08) 40px),
+        radial-gradient(circle at 20px 20px, rgba(55, 65, 81, 0.12) 2px, transparent 2px),
+        radial-gradient(circle at 40px 40px, rgba(55, 65, 81, 0.12) 2px, transparent 2px);
+    background-size: 40px 40px, 40px 40px, 40px 40px, 40px 40px;
+}
+
+/* HEADER */
+
+header {
+    padding-top: 40px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 70px;
+}
+
+/* MAIN */
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 100px;
+    /* max-width: 1100px; */
+    margin: 0 auto;
+}
+
+.settings {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+    width: 200px;
+}
+
+button, input {
+    width: 100%;
+}
+
+button {
+    font-family: inherit;
+    font-size: 17px;
+    color: var(--dark);
+    border: 1px solid var(--dark);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+button.active {
+    background-color: var(--dark);
+    color: var(--light);
+}
+
+input[type='color'] {
+    appearance: none;
+    border: none;
+    border-radius: 5px;
+    width: 100px;
+    height: 100px;
+    background-color: transparent;
+}
+
+input[type='range'] {
+    accent-color: var(--dark);
+}
+
+.grid-size-display {
+    font-size: 20px;
+    margin-bottom: -20px;
+}
+
+.grid {
+    display: grid;
+    width: 600px;
+    height: 600px;
+    background-color:#fefefe;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+
+.grid-element {
+    user-select: none;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    height: 5vh;
+    text-align: center;
+    color: var(--dark);
+}
+
+.github-logo {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.github-logo:hover {
+  transform: rotate(360deg) scale(1.2);
+}
