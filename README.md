@@ -1,4 +1,4 @@
-# 🎨 Etch-a-Sketch Web Application
+# 🎨 Etch-a-Sketch (Pixel Art)
 
 A pixel art drawing application built with HTML, CSS, and Vanilla JavaScript to demonstrate DOM manipulation and front-end development skills.
 
