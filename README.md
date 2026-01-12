@@ -4,7 +4,7 @@ A pixel art drawing application built with HTML, CSS, and Vanilla JavaScript to 
 
 ## 🚀 Live Demo
 
-[[[Click Here]](https://amhkg.github.io/etch-a-sketch/)
+[[Click Here]](https://amhkg.github.io/etch-a-sketch/)
 
 ## 🖼️ My Pixel Art Showcase
 
